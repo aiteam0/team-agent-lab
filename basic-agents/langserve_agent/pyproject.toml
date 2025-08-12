@@ -1,0 +1,21 @@
+[project]
+name = "langserve-agent"
+version = "1.0.0"
+requires-python = ">=3.12"
+dependencies = [
+    "langserve[all]>=0.1.0",
+    "langgraph>=0.2.0",
+    "fastapi>=0.100.0",
+    "uvicorn>=0.23.0",
+    "langchain>=0.3.0",
+    "langchain-openai>=0.2.0",
+    "langchain-anthropic>=0.2.0",
+    "langchain-community>=0.3.0",
+    "tavily-python>=0.5.0",
+    "python-dotenv>=1.0.0",
+    "httpx>=0.28.1",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
